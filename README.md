@@ -17,7 +17,7 @@ This project covers everything a Data Analyst does on the job:
 - Business-driven SQL analytics
 - Interactive visual storytelling
 
-```
+---
 
 ## 🛠️ Tech Stack
 
@@ -31,7 +31,8 @@ This project covers everything a Data Analyst does on the job:
 | Power BI                | Interactive Dashboard & DAX Measures  |
 | Jupyter Notebook        | Development Environment               |
 
-```
+---
+
 ## 📂 Dataset
 Due to file size limits, the cleaned dataset is available here:
 
