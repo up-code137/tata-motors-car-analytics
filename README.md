@@ -260,14 +260,13 @@ RETURN DIVIDE(CurrentMonth - PrevMonth, PrevMonth)
 ## 📸 Dashboard Screenshots
 
 ### Sales Analysis
-![Sales Analysis](screenshots/sales_analysis.png)
+![Sales Analysis](Screenshots/sales_analysis.png)
 
 ### Product Analysis
-![Product Analysis](screenshots/product_analysis.png)
+![Product Analysis](Screenshots/product_analysis.png)
 
 ### Market Analysis
-![Market Analysis](screenshots/market_analysis.png)
-
+![Market Analysis](Screenshots/market_analysis.png)
 ---
 
 ## 🚀 How to Run This Project
